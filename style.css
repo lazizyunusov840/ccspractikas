@@ -1,0 +1,57 @@
+h1 {
+    color: yellow;
+}
+
+.first {
+    color:lime;
+}
+
+.zero {
+    background-color:midnightblue;
+    text-align: center;
+    border-bottom-left-radius: 30px;
+    color: white;
+}
+
+img {
+    border: solid 3px yellow;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: solid 1px yellow;
+    width: 480px;
+}
+
+th {
+    background-color: midnightblue;
+}
+
+td {
+    background-color: rgb(48, 42, 133);
+}
+
+a {
+    color: white;
+}   
+
+input {
+    width: 1300px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: yellow;
+    width: 400px;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.second {
+    display: flex;
+    justify-content: center;
+}
